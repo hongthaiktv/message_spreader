@@ -82,7 +82,7 @@ RUN addgroup -g 1000 node \
 
 
 COPY docker-entrypoint.sh /usr/local/bin/
-COPY * /home
+COPY index.js /home
 ENTRYPOINT ["docker-entrypoint.sh"]
 
 CMD [ "node" ]
