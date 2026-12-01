@@ -1,6 +1,6 @@
 {
 	"rate": 5,
-	"quiet": false,
-	"current": "blackSites",
-	"mode": "normal"
+	"quiet": true,
+	"current": "mainSites",
+	"mode": "quiet"
 }
