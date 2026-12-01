@@ -6,7 +6,10 @@
 		"query": "h4"
 	},
 	"vietnamnet.vn/chinh-tri",
-	"vnexpress.net",
+	{
+		"url": "vnexpress.net",
+		"query": "article"
+	},
 	"www.nytimes.com/international",
 	"edition.cnn.com",
 	"www.forbes.com",
@@ -18,7 +21,7 @@
 	"www.abc.net.au",
 	"www.cbc.ca/news/canada",
 	{
-		"url": "vnexpress.net",
-		"query": "article"
+		"url": "https://sgzzjg81amuw-production-ai6wpky9.us-central1.suga.run",
+		"query": "default"
 	}
 ]
