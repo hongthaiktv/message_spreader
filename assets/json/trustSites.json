@@ -1,7 +1,10 @@
 [
 	"mspreader.onrender.com",
-	"mspreader.up.railway.app",
-	{"url": "news.google.com", "query": "h4"},
+	"msspreader.up.railway.app",
+	{
+		"url": "news.google.com",
+		"query": "h4"
+	},
 	"vietnamnet.vn/chinh-tri",
 	"vnexpress.net",
 	"www.nytimes.com/international",
@@ -13,6 +16,9 @@
 	"apnews.com",
 	"www.nbcnews.com",
 	"www.abc.net.au",
-	"www.cbc.ca/news/canada"
+	"www.cbc.ca/news/canada",
+	{
+		"url": "vnexpress.net",
+		"query": "article"
+	}
 ]
-
