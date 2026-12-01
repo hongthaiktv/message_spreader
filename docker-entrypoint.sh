@@ -8,5 +8,5 @@ if [ "${1#-}" != "${1}" ] || [ -z "$(command -v "${1}")" ] || { [ -f "${1}" ] &&
   set -- node "$@"
 fi
 
-ls /data
+ls $HOME
 exec "$@" index.js
