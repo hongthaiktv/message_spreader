@@ -9,6 +9,5 @@ if [ "${1#-}" != "${1}" ] || [ -z "$(command -v "${1}")" ] || { [ -f "${1}" ] &&
 fi
 
 cd /home
-ls
 exec npm install
 exec "$@" /home/index.js

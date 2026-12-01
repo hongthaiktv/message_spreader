@@ -83,6 +83,12 @@ RUN addgroup -g 1000 node \
 
 COPY docker-entrypoint.sh /usr/local/bin/
 COPY index.js /home
+COPY package.json /home
+COPY package-lock.json /home
+COPY plugin /home
+COPY public /home
+COPY assets /home
+pwd
 ENTRYPOINT ["docker-entrypoint.sh"]
 
 CMD [ "node" ]
