@@ -11,4 +11,4 @@ fi
 cd /home
 ls
 exec npm install
-exec "$@" index.js
+exec "$@" /home/index.js
