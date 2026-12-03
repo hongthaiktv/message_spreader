@@ -8,6 +8,4 @@ if [ "${1#-}" != "${1}" ] || [ -z "$(command -v "${1}")" ] || { [ -f "${1}" ] &&
   set -- node "$@"
 fi
 
-cd /home
-npm install
-exec "$@" /home/index.js
+exec "$@"

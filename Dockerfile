@@ -7,9 +7,14 @@ RUN addgroup -g 1000 node \
     && apk add --no-cache \
         libatomic \
         libstdc++ \
-    && apk add --no-cache --virtual .build-deps \
         gnupg \
         curl \
+		wget \
+		openssl \
+		openssh \
+		git \
+		net-tools \
+		bind-tools \
     && ARCH= OPENSSL_ARCH='linux*' && alpineArch="$(apk --print-arch)" \
       && case "${alpineArch##*-}" in \
         x86_64) ARCH='x64' OPENSSL_ARCH=linux-x86_64;; \
@@ -88,6 +93,8 @@ COPY package-lock.json /home/package-lock.json
 COPY plugin /home/plugin
 COPY public /home/public
 COPY assets /home/assets
+WORKDIR /home
+RUN npm install
 ENTRYPOINT ["docker-entrypoint.sh"]
 
-CMD [ "node" ]
+CMD [ "node", "index.js" ]
